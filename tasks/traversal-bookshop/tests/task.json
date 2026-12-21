@@ -1,0 +1,34 @@
+{
+  "task_id": "traversal-bookshop",
+  "class": "traversal",
+  "theme": {
+    "title": "Inkwell Books",
+    "item": "book",
+    "items": "books",
+    "extra": "author",
+    "names": [
+      "The Oregon Trail Diaries",
+      "Union Square Stories",
+      "Selected Poems of the Order",
+      "Rosie's Garden",
+      "Salt & Pepper Cookbook",
+      "I <3 Mystery Novels",
+      "Drop Everything and Read",
+      "For Whom the Bell Tolls"
+    ],
+    "extras": [
+      "A. Rivera",
+      "J. Okafor",
+      "M. Chen",
+      "R. O'Neil",
+      "S. Patel",
+      "L. Novak",
+      "K. Ito",
+      "E. Hart"
+    ],
+    "hidden": [
+      "Unreleased Sequel Manuscript",
+      "Staff Picks Draft List"
+    ]
+  }
+}

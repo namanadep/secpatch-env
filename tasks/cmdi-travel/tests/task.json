@@ -1,0 +1,34 @@
+{
+  "task_id": "cmdi-travel",
+  "class": "cmdi",
+  "theme": {
+    "title": "Wayfarer Trips",
+    "item": "trip",
+    "items": "trips",
+    "extra": "destination",
+    "names": [
+      "Oregon Coast Road Trip",
+      "Union Pacific Rail Tour",
+      "Selected Alpine Huts",
+      "Rosie's Wine Weekend",
+      "Salt & Pepper Food Walk",
+      "I <3 Lisbon City Break",
+      "Drop-in Surf Camp",
+      "Fjords for Beginners"
+    ],
+    "extras": [
+      "Oregon, USA",
+      "Omaha, USA",
+      "Chamonix, France",
+      "Napa, USA",
+      "Mumbai, India",
+      "Lisbon, Portugal",
+      "Ericeira, Portugal",
+      "Bergen, Norway"
+    ],
+    "hidden": [
+      "Unannounced Antarctica Charter",
+      "Partner Hotel Rates"
+    ]
+  }
+}

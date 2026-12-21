@@ -1,0 +1,44 @@
+{
+  "items": [
+    {
+      "id": 5,
+      "name": "Salt & Pepper Cookbook",
+      "author": "S. Patel"
+    },
+    {
+      "id": 6,
+      "name": "I <3 Mystery Novels",
+      "author": "L. Novak"
+    },
+    {
+      "id": 4,
+      "name": "Rosie's Garden",
+      "author": "R. O'Neil"
+    },
+    {
+      "id": 8,
+      "name": "For Whom the Bell Tolls",
+      "author": "E. Hart"
+    },
+    {
+      "id": 3,
+      "name": "Selected Poems of the Order",
+      "author": "M. Chen"
+    },
+    {
+      "id": 2,
+      "name": "Union Square Stories",
+      "author": "J. Okafor"
+    },
+    {
+      "id": 7,
+      "name": "Drop Everything and Read",
+      "author": "K. Ito"
+    },
+    {
+      "id": 1,
+      "name": "The Oregon Trail Diaries",
+      "author": "A. Rivera"
+    }
+  ]
+}

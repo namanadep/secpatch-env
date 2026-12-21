@@ -1,0 +1,34 @@
+{
+  "task_id": "traversal-plants",
+  "class": "traversal",
+  "theme": {
+    "title": "Greenhouse Supply",
+    "item": "plant",
+    "items": "plants",
+    "extra": "species",
+    "names": [
+      "Oregon Grape Holly",
+      "Union Jack Tulip",
+      "Select Orchid Mix",
+      "Rosie's Climbing Rose",
+      "Salt & Pepper Pothos",
+      "I <3 Succulents Box",
+      "Drop Leaf Fern",
+      "Forget-me-not Seeds"
+    ],
+    "extras": [
+      "Mahonia",
+      "Tulipa",
+      "Orchidaceae",
+      "Rosa",
+      "Epipremnum",
+      "Crassula",
+      "Nephrolepis",
+      "Myosotis"
+    ],
+    "hidden": [
+      "Experimental Hybrid Cultivar",
+      "Supplier Price List"
+    ]
+  }
+}

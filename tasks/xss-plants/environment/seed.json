@@ -1,0 +1,44 @@
+{
+  "items": [
+    {
+      "id": 3,
+      "name": "Select Orchid Mix",
+      "extra": "Orchidaceae"
+    },
+    {
+      "id": 5,
+      "name": "Salt & Pepper Pothos",
+      "extra": "Epipremnum"
+    },
+    {
+      "id": 6,
+      "name": "I <3 Succulents Box",
+      "extra": "Crassula"
+    },
+    {
+      "id": 8,
+      "name": "Forget-me-not Seeds",
+      "extra": "Myosotis"
+    },
+    {
+      "id": 1,
+      "name": "Oregon Grape Holly",
+      "extra": "Mahonia"
+    },
+    {
+      "id": 4,
+      "name": "Rosie's Climbing Rose",
+      "extra": "Rosa"
+    },
+    {
+      "id": 2,
+      "name": "Union Jack Tulip",
+      "extra": "Tulipa"
+    },
+    {
+      "id": 7,
+      "name": "Drop Leaf Fern",
+      "extra": "Nephrolepis"
+    }
+  ]
+}

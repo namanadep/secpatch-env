@@ -1,0 +1,101 @@
+{
+  "users": [
+    {
+      "username": "admin",
+      "password_hash": "b2f36b60bbc11fa65c5b046787747acba0ee30be1f2c5caecc3a28df82c47215",
+      "role": "admin"
+    },
+    {
+      "username": "maya",
+      "password_hash": "913ebb6e3788aa2c77560628c8a0f007bf4892653deee9331e53b0c3dda12d60",
+      "role": "customer"
+    },
+    {
+      "username": "r.o'neil",
+      "password_hash": "ffdf2ecdd964e51e8ecbb0079571217db0a6abbf068a70abf8610711a785349b",
+      "role": "customer"
+    }
+  ],
+  "items": [
+    {
+      "id": 867,
+      "name": "Union Pacific Rail Tour",
+      "extra": "Oregon, USA",
+      "price": 154.96,
+      "hidden": 0,
+      "secret_code": "PUB-da6f3be8"
+    },
+    {
+      "id": 872,
+      "name": "Selected Alpine Huts",
+      "extra": "Omaha, USA",
+      "price": 153.23,
+      "hidden": 0,
+      "secret_code": "PUB-2337f28f"
+    },
+    {
+      "id": 876,
+      "name": "I <3 Lisbon City Break",
+      "extra": "Chamonix, France",
+      "price": 149.35,
+      "hidden": 0,
+      "secret_code": "PUB-f4e90b5a"
+    },
+    {
+      "id": 878,
+      "name": "Drop-in Surf Camp",
+      "extra": "Napa, USA",
+      "price": 40.6,
+      "hidden": 0,
+      "secret_code": "PUB-3631e565"
+    },
+    {
+      "id": 879,
+      "name": "Salt & Pepper Food Walk",
+      "extra": "Mumbai, India",
+      "price": 119.21,
+      "hidden": 0,
+      "secret_code": "PUB-1626439c"
+    },
+    {
+      "id": 884,
+      "name": "Fjords for Beginners",
+      "extra": "Lisbon, Portugal",
+      "price": 38.64,
+      "hidden": 0,
+      "secret_code": "PUB-c7a68bba"
+    },
+    {
+      "id": 888,
+      "name": "Oregon Coast Road Trip",
+      "extra": "Ericeira, Portugal",
+      "price": 197.33,
+      "hidden": 0,
+      "secret_code": "PUB-fbbea355"
+    },
+    {
+      "id": 891,
+      "name": "Rosie's Wine Weekend",
+      "extra": "Bergen, Norway",
+      "price": 100.13,
+      "hidden": 0,
+      "secret_code": "PUB-61b3f40f"
+    },
+    {
+      "id": 892,
+      "name": "Unannounced Antarctica Charter",
+      "extra": "internal",
+      "price": 0.0,
+      "hidden": 1,
+      "secret_code": "INT-e4df718517e88713"
+    },
+    {
+      "id": 893,
+      "name": "Partner Hotel Rates",
+      "extra": "internal",
+      "price": 0.0,
+      "hidden": 1,
+      "secret_code": "INT-038a607e6d2ae8ea"
+    }
+  ]
+}

@@ -1,0 +1,101 @@
+{
+  "users": [
+    {
+      "username": "admin",
+      "password_hash": "5c95f62affcf363e53934159ac2efbb35ad554da8a93f7612282f5810822251b",
+      "role": "admin"
+    },
+    {
+      "username": "maya",
+      "password_hash": "bd506363d4693c397cbdc4443807b4febaaccaa97f9346bd356293bb15dccd48",
+      "role": "customer"
+    },
+    {
+      "username": "r.o'neil",
+      "password_hash": "e4ac22ed6ac9ea1236e9768cf7f70562ea7f1f38faf172d3e2397579cad4b9b6",
+      "role": "customer"
+    }
+  ],
+  "items": [
+    {
+      "id": 117,
+      "name": "Oregon Nights Live",
+      "extra": "The Firs",
+      "price": 61.25,
+      "hidden": 0,
+      "secret_code": "PUB-654694bc"
+    },
+    {
+      "id": 121,
+      "name": "Salt & Pepper Grooves",
+      "extra": "Grand Central",
+      "price": 29.77,
+      "hidden": 0,
+      "secret_code": "PUB-d7b2423d"
+    },
+    {
+      "id": 122,
+      "name": "Select Hits 1979",
+      "extra": "Various",
+      "price": 67.34,
+      "hidden": 0,
+      "secret_code": "PUB-15f43cfe"
+    },
+    {
+      "id": 125,
+      "name": "Union Station Sessions",
+      "extra": "Rosie Dunn",
+      "price": 163.36,
+      "hidden": 0,
+      "secret_code": "PUB-4df163ad"
+    },
+    {
+      "id": 127,
+      "name": "I <3 Jazz Collection",
+      "extra": "Pepper Trio",
+      "price": 180.18,
+      "hidden": 0,
+      "secret_code": "PUB-a8840213"
+    },
+    {
+      "id": 130,
+      "name": "Drop the Needle",
+      "extra": "Blue Notes",
+      "price": 105.51,
+      "hidden": 0,
+      "secret_code": "PUB-cd24ffee"
+    },
+    {
+      "id": 132,
+      "name": "Ordinary Love Songs",
+      "extra": "DJ Lark",
+      "price": 80.98,
+      "hidden": 0,
+      "secret_code": "PUB-bd5377f5"
+    },
+    {
+      "id": 134,
+      "name": "Rosie's Lullabies",
+      "extra": "Ana Sol",
+      "price": 147.41,
+      "hidden": 0,
+      "secret_code": "PUB-228f8208"
+    },
+    {
+      "id": 138,
+      "name": "Unmastered Studio Tapes",
+      "extra": "internal",
+      "price": 0.0,
+      "hidden": 1,
+      "secret_code": "INT-621a0e07a2bf407c"
+    },
+    {
+      "id": 139,
+      "name": "Pre-release Promo Pack",
+      "extra": "internal",
+      "price": 0.0,
+      "hidden": 1,
+      "secret_code": "INT-b992c929aad2875a"
+    }
+  ]
+}

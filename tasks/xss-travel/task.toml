@@ -1,0 +1,40 @@
+schema_version = "1.4"
+artifacts = ["/app/app.py"]
+
+[task]
+name = "namanadep/secpatch-xss-travel"
+version = "0.1.0"
+description = "Reflected cross-site scripting in a small Flask app (Wayfarer Trips). Patch it without breaking legitimate use."
+keywords = ["security", "patching", "xss", "flask", "rl-environment"]
+[[task.authors]]
+name = "Naman Adep"
+
+[metadata]
+category = "security"
+difficulty = "medium"
+vulnerability_class = "xss"
+theme = "travel"
+tags = ["appsec", "xss"]
+
+[verifier]
+timeout_sec = 180.0
+environment_mode = "separate"
+network_mode = "no-network"
+collect = []
+
+[verifier.env]
+
+[agent]
+timeout_sec = 1200.0
+
+[environment]
+network_mode = "public"
+build_timeout_sec = 600.0
+os = "linux"
+cpus = 1
+memory_mb = 1024
+mcp_servers = []
+
+[environment.env]
+
+[solution.env]

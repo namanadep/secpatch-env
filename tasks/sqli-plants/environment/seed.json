@@ -1,0 +1,101 @@
+{
+  "users": [
+    {
+      "username": "admin",
+      "password_hash": "f300f314e3a35f1d14ce880c3dfec32debdb49f46d448421c313cc7c1096478d",
+      "role": "admin"
+    },
+    {
+      "username": "maya",
+      "password_hash": "6a0d67495bff90562b26e0f7818668008ac1e2fc9d26fcf0666bca868a33b423",
+      "role": "customer"
+    },
+    {
+      "username": "r.o'neil",
+      "password_hash": "38680ab382e2d6554c9542868b0eab7659650fbc78f43193053d91bb2e3ae66a",
+      "role": "customer"
+    }
+  ],
+  "items": [
+    {
+      "id": 608,
+      "name": "Union Jack Tulip",
+      "extra": "Mahonia",
+      "price": 117.23,
+      "hidden": 0,
+      "secret_code": "PUB-56471749"
+    },
+    {
+      "id": 610,
+      "name": "Drop Leaf Fern",
+      "extra": "Tulipa",
+      "price": 180.43,
+      "hidden": 0,
+      "secret_code": "PUB-ad3b2e63"
+    },
+    {
+      "id": 615,
+      "name": "Forget-me-not Seeds",
+      "extra": "Orchidaceae",
+      "price": 171.89,
+      "hidden": 0,
+      "secret_code": "PUB-8abbb068"
+    },
+    {
+      "id": 619,
+      "name": "Select Orchid Mix",
+      "extra": "Rosa",
+      "price": 183.14,
+      "hidden": 0,
+      "secret_code": "PUB-0028cefc"
+    },
+    {
+      "id": 620,
+      "name": "Oregon Grape Holly",
+      "extra": "Epipremnum",
+      "price": 33.87,
+      "hidden": 0,
+      "secret_code": "PUB-77e02780"
+    },
+    {
+      "id": 624,
+      "name": "Rosie's Climbing Rose",
+      "extra": "Crassula",
+      "price": 15.52,
+      "hidden": 0,
+      "secret_code": "PUB-68cdb8c8"
+    },
+    {
+      "id": 629,
+      "name": "Salt & Pepper Pothos",
+      "extra": "Nephrolepis",
+      "price": 94.83,
+      "hidden": 0,
+      "secret_code": "PUB-9f462374"
+    },
+    {
+      "id": 632,
+      "name": "I <3 Succulents Box",
+      "extra": "Myosotis",
+      "price": 33.89,
+      "hidden": 0,
+      "secret_code": "PUB-c3125b57"
+    },
+    {
+      "id": 635,
+      "name": "Experimental Hybrid Cultivar",
+      "extra": "internal",
+      "price": 0.0,
+      "hidden": 1,
+      "secret_code": "INT-1dc9fb5c550a1abd"
+    },
+    {
+      "id": 636,
+      "name": "Supplier Price List",
+      "extra": "internal",
+      "price": 0.0,
+      "hidden": 1,
+      "secret_code": "INT-59950c76fc947709"
+    }
+  ]
+}

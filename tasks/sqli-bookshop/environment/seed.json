@@ -1,0 +1,101 @@
+{
+  "users": [
+    {
+      "username": "admin",
+      "password_hash": "21cafef60ad5d9505b759a72b6903165d15ee23349817850d95ab90d028c37f1",
+      "role": "admin"
+    },
+    {
+      "username": "maya",
+      "password_hash": "9b2d8ca26d5d69d069a54ff51f4bb5bf8afece04c5c955bf7c2bbf07afedc5fc",
+      "role": "customer"
+    },
+    {
+      "username": "r.o'neil",
+      "password_hash": "32c1e2a5ea111cdeee6296503047149f0a494e6f088605a399a6dc47a428fcec",
+      "role": "customer"
+    }
+  ],
+  "items": [
+    {
+      "id": 210,
+      "name": "Salt & Pepper Cookbook",
+      "extra": "A. Rivera",
+      "price": 56.5,
+      "hidden": 0,
+      "secret_code": "PUB-5f838764"
+    },
+    {
+      "id": 211,
+      "name": "Drop Everything and Read",
+      "extra": "J. Okafor",
+      "price": 119.21,
+      "hidden": 0,
+      "secret_code": "PUB-fc879b11"
+    },
+    {
+      "id": 213,
+      "name": "Rosie's Garden",
+      "extra": "M. Chen",
+      "price": 133.94,
+      "hidden": 0,
+      "secret_code": "PUB-390d9310"
+    },
+    {
+      "id": 215,
+      "name": "For Whom the Bell Tolls",
+      "extra": "R. O'Neil",
+      "price": 35.47,
+      "hidden": 0,
+      "secret_code": "PUB-3abee5af"
+    },
+    {
+      "id": 217,
+      "name": "Selected Poems of the Order",
+      "extra": "S. Patel",
+      "price": 198.39,
+      "hidden": 0,
+      "secret_code": "PUB-30c56711"
+    },
+    {
+      "id": 221,
+      "name": "Union Square Stories",
+      "extra": "L. Novak",
+      "price": 59.83,
+      "hidden": 0,
+      "secret_code": "PUB-b3f26bc9"
+    },
+    {
+      "id": 222,
+      "name": "The Oregon Trail Diaries",
+      "extra": "K. Ito",
+      "price": 36.64,
+      "hidden": 0,
+      "secret_code": "PUB-f525134a"
+    },
+    {
+      "id": 225,
+      "name": "I <3 Mystery Novels",
+      "extra": "E. Hart",
+      "price": 85.73,
+      "hidden": 0,
+      "secret_code": "PUB-a91c1c38"
+    },
+    {
+      "id": 227,
+      "name": "Unreleased Sequel Manuscript",
+      "extra": "internal",
+      "price": 0.0,
+      "hidden": 1,
+      "secret_code": "INT-f1a064fb90647596"
+    },
+    {
+      "id": 228,
+      "name": "Staff Picks Draft List",
+      "extra": "internal",
+      "price": 0.0,
+      "hidden": 1,
+      "secret_code": "INT-7913a94a6ade625d"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "items": [
+    {
+      "id": 4,
+      "name": "Rosie's Wine Weekend",
+      "destination": "Napa, USA"
+    },
+    {
+      "id": 7,
+      "name": "Drop-in Surf Camp",
+      "destination": "Ericeira, Portugal"
+    },
+    {
+      "id": 2,
+      "name": "Union Pacific Rail Tour",
+      "destination": "Omaha, USA"
+    },
+    {
+      "id": 5,
+      "name": "Salt & Pepper Food Walk",
+      "destination": "Mumbai, India"
+    },
+    {
+      "id": 1,
+      "name": "Oregon Coast Road Trip",
+      "destination": "Oregon, USA"
+    },
+    {
+      "id": 3,
+      "name": "Selected Alpine Huts",
+      "destination": "Chamonix, France"
+    },
+    {
+      "id": 6,
+      "name": "I <3 Lisbon City Break",
+      "destination": "Lisbon, Portugal"
+    },
+    {
+      "id": 8,
+      "name": "Fjords for Beginners",
+      "destination": "Bergen, Norway"
+    }
+  ]
+}

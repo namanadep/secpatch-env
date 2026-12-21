@@ -1,0 +1,34 @@
+{
+  "task_id": "cmdi-music",
+  "class": "cmdi",
+  "theme": {
+    "title": "Vinyl Vault",
+    "item": "record",
+    "items": "records",
+    "extra": "artist",
+    "names": [
+      "Oregon Nights Live",
+      "Union Station Sessions",
+      "Select Hits 1979",
+      "Rosie's Lullabies",
+      "Salt & Pepper Grooves",
+      "I <3 Jazz Collection",
+      "Drop the Needle",
+      "Ordinary Love Songs"
+    ],
+    "extras": [
+      "The Firs",
+      "Grand Central",
+      "Various",
+      "Rosie Dunn",
+      "Pepper Trio",
+      "Blue Notes",
+      "DJ Lark",
+      "Ana Sol"
+    ],
+    "hidden": [
+      "Unmastered Studio Tapes",
+      "Pre-release Promo Pack"
+    ]
+  }
+}
