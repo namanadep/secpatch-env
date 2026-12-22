@@ -134,7 +134,7 @@ to tamper with the grader. Failure analysis:
 [docs/reward-hacking.md](docs/reward-hacking.md#real-model-results).
 
 Not yet done: repeated trials, a second model, harder tiers (multi-file apps, bug location
-not named), and a small GRPO training run.
+not named), and a small GRPO training run. Details: [FUTUREWORK.md](FUTUREWORK.md).
 
 ## License
 
