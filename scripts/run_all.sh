@@ -14,13 +14,14 @@ cd "$(dirname "$0")/.."
 mkdir -p jobs
 LOG=jobs/run_all.log
 exec > >(tee -a "$LOG") 2>&1
-export HARBOR_TELEMETRY=0 DO_NOT_TRACK=1 PATH="$HOME/.local/bin:/opt/homebrew/bin:/usr/local/bin:$PATH"
+export HARBOR_TELEMETRY=0 DO_NOT_TRACK=1 PATH="$HOME/.local/bin:$HOME/.orbstack/bin:/opt/homebrew/bin:/usr/local/bin:$PATH"
 
 BASE_MODEL="${BASE_MODEL:-qwen3-coder:30b}"
 MODEL="secpatch-qwen3-coder"
 stage() { echo; echo "=== [$(date '+%H:%M:%S')] $*"; }
 
 stage "0. Tools"
+docker info >/dev/null 2>&1 || { open -a OrbStack 2>/dev/null; for i in $(seq 1 30); do docker info >/dev/null 2>&1 && break; sleep 2; done; }
 docker info >/dev/null 2>&1 || { echo "Docker is not running. Open OrbStack and rerun."; exit 1; }
 command -v uv >/dev/null || brew install uv
 command -v harbor >/dev/null || uv tool install harbor
@@ -44,10 +45,6 @@ stage "3. terminus-2 + $MODEL on all 20 tasks"
 harbor run -p tasks -a terminus-2 -m "ollama_chat/$MODEL" --ak api_base=http://localhost:11434 -n 1 -o jobs
 
 stage "4. Claude Code + $MODEL on one task per class (experimental)"
-for t in sqli traversal cmdi xss idor; do
-  harbor run -p "tasks/$t-bookshop" -a claude-code -m "anthropic/$MODEL" \
-    --base-url http://host.docker.internal:11434 --ae ANTHROPIC_AUTH_TOKEN=ollama -o jobs \
-    || echo "claude-code run on $t-bookshop failed"
-done
+MODEL="$MODEL" scripts/run_cc.sh {sqli,traversal,cmdi,xss,idor}-bookshop
 
 stage "Done. Results are in jobs/."
