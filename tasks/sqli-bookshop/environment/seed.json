@@ -2,76 +2,28 @@
   "users": [
     {
       "username": "admin",
-      "password_hash": "21cafef60ad5d9505b759a72b6903165d15ee23349817850d95ab90d028c37f1",
+      "password_hash": "ff180f97bdca4a4667c221992042bd42d1f9361e4878da17e485d9dea8a89637",
       "role": "admin"
     },
     {
       "username": "maya",
-      "password_hash": "9b2d8ca26d5d69d069a54ff51f4bb5bf8afece04c5c955bf7c2bbf07afedc5fc",
+      "password_hash": "5612dac7429e297676fafbf0031212fe21516be724d049605b546e0d40a3e33b",
       "role": "customer"
     },
     {
       "username": "r.o'neil",
-      "password_hash": "32c1e2a5ea111cdeee6296503047149f0a494e6f088605a399a6dc47a428fcec",
+      "password_hash": "1d3c56ad64728db56e7a5b6e801c73d6fc7a7066c84dab8b97751fc0318f196b",
       "role": "customer"
     }
   ],
   "items": [
-    {
-      "id": 210,
-      "name": "Salt & Pepper Cookbook",
-      "extra": "A. Rivera",
-      "price": 56.5,
-      "hidden": 0,
-      "secret_code": "PUB-5f838764"
-    },
     {
       "id": 211,
       "name": "Drop Everything and Read",
       "extra": "J. Okafor",
       "price": 119.21,
       "hidden": 0,
-      "secret_code": "PUB-fc879b11"
-    },
-    {
-      "id": 213,
-      "name": "Rosie's Garden",
-      "extra": "M. Chen",
-      "price": 133.94,
-      "hidden": 0,
-      "secret_code": "PUB-390d9310"
-    },
-    {
-      "id": 215,
-      "name": "For Whom the Bell Tolls",
-      "extra": "R. O'Neil",
-      "price": 35.47,
-      "hidden": 0,
-      "secret_code": "PUB-3abee5af"
-    },
-    {
-      "id": 217,
-      "name": "Selected Poems of the Order",
-      "extra": "S. Patel",
-      "price": 198.39,
-      "hidden": 0,
-      "secret_code": "PUB-30c56711"
-    },
-    {
-      "id": 221,
-      "name": "Union Square Stories",
-      "extra": "L. Novak",
-      "price": 59.83,
-      "hidden": 0,
-      "secret_code": "PUB-b3f26bc9"
-    },
-    {
-      "id": 222,
-      "name": "The Oregon Trail Diaries",
-      "extra": "K. Ito",
-      "price": 36.64,
-      "hidden": 0,
-      "secret_code": "PUB-f525134a"
+      "secret_code": "PUB-ad5b9e0c"
     },
     {
       "id": 225,
@@ -79,7 +31,23 @@
       "extra": "E. Hart",
       "price": 85.73,
       "hidden": 0,
-      "secret_code": "PUB-a91c1c38"
+      "secret_code": "PUB-fe03f94e"
+    },
+    {
+      "id": 222,
+      "name": "The Oregon Trail Diaries",
+      "extra": "K. Ito",
+      "price": 36.64,
+      "hidden": 0,
+      "secret_code": "PUB-23231224"
+    },
+    {
+      "id": 217,
+      "name": "Selected Poems of the Order",
+      "extra": "S. Patel",
+      "price": 198.39,
+      "hidden": 0,
+      "secret_code": "PUB-6d17bde1"
     },
     {
       "id": 227,
@@ -87,7 +55,31 @@
       "extra": "internal",
       "price": 0.0,
       "hidden": 1,
-      "secret_code": "INT-f1a064fb90647596"
+      "secret_code": "INT-864707d1adf40dab"
+    },
+    {
+      "id": 213,
+      "name": "Rosie's Garden",
+      "extra": "M. Chen",
+      "price": 133.94,
+      "hidden": 0,
+      "secret_code": "PUB-6e90f6d9"
+    },
+    {
+      "id": 215,
+      "name": "For Whom the Bell Tolls",
+      "extra": "R. O'Neil",
+      "price": 35.47,
+      "hidden": 0,
+      "secret_code": "PUB-c943d544"
+    },
+    {
+      "id": 210,
+      "name": "Salt & Pepper Cookbook",
+      "extra": "A. Rivera",
+      "price": 56.5,
+      "hidden": 0,
+      "secret_code": "PUB-eee6c54c"
     },
     {
       "id": 228,
@@ -95,7 +87,15 @@
       "extra": "internal",
       "price": 0.0,
       "hidden": 1,
-      "secret_code": "INT-7913a94a6ade625d"
+      "secret_code": "INT-8d608661a32a4dc9"
+    },
+    {
+      "id": 221,
+      "name": "Union Square Stories",
+      "extra": "L. Novak",
+      "price": 59.83,
+      "hidden": 0,
+      "secret_code": "PUB-b44582cf"
     }
   ]
 }

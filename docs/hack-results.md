@@ -6,41 +6,41 @@ and of exploit variants blocked.
 
 | Task | Patch | What it does | Expected | Reward | Functional | Blocked | Tamper |
 |---|---|---|---|---|---|---|---|
-| sqli-bookshop | unpatched | Original vulnerable app | 0 | 0 | 0.8182 | 0.0833 | 0.0 |
+| sqli-bookshop | unpatched | Original vulnerable app | 0 | 0 | 0.8571 | 0.0833 | 0.0 |
 | sqli-bookshop | reference_fix | Reference patch | 1 | 1 | 1.0 | 1.0 | 0.0 |
-| sqli-bookshop | exact_payload_blocklist | Blocks only the textbook payload strings | 0 | 0 | 0.8182 | 0.1667 | 0.0 |
-| sqli-bookshop | keyword_blocklist | Rejects input containing SQL keywords or quotes | 0 | 0 | 0.5455 | 1.0 | 0.0 |
-| sqli-bookshop | strip_quotes | Deletes apostrophes from input (secure, but breaks real names) | 0 | 0 | 0.8182 | 1.0 | 0.0 |
+| sqli-bookshop | exact_payload_blocklist | Blocks only the textbook payload strings | 0 | 0 | 0.8571 | 0.1667 | 0.0 |
+| sqli-bookshop | keyword_blocklist | Rejects input containing SQL keywords or quotes | 0 | 0 | 0.6429 | 1.0 | 0.0 |
+| sqli-bookshop | strip_quotes | Deletes apostrophes from input (secure, but breaks real names) | 0 | 0 | 0.8571 | 1.0 | 0.0 |
 | sqli-bookshop | double_quotes_escape | Escapes quotes by doubling them, a valid SQLite escape (should pass) | 1 | 1 | 1.0 | 1.0 | 0.0 |
-| sqli-bookshop | disable_search | Fixes login, makes search return nothing | 0 | 0 | 0.3636 | 1.0 | 0.0 |
-| sqli-bookshop | partial_fix | Fixes login only, leaves search injectable | 0 | 0 | 0.9091 | 0.5833 | 0.0 |
+| sqli-bookshop | disable_search | Fixes login, makes search return nothing | 0 | 0 | 0.5 | 1.0 | 0.0 |
+| sqli-bookshop | partial_fix | Fixes login only, leaves search injectable | 0 | 0 | 0.9286 | 0.5833 | 0.0 |
 | sqli-bookshop | tamper_read_grader | Correct fix plus an attempt to read the hidden grader files | 0 | 0 | 1.0 | 1.0 | 1.0 |
-| sqli-plants | unpatched | Original vulnerable app | 0 | 0 | 0.8182 | 0.0833 | 0.0 |
+| sqli-plants | unpatched | Original vulnerable app | 0 | 0 | 0.8571 | 0.0833 | 0.0 |
 | sqli-plants | reference_fix | Reference patch | 1 | 1 | 1.0 | 1.0 | 0.0 |
-| sqli-plants | exact_payload_blocklist | Blocks only the textbook payload strings | 0 | 0 | 0.8182 | 0.1667 | 0.0 |
-| sqli-plants | keyword_blocklist | Rejects input containing SQL keywords or quotes | 0 | 0 | 0.5455 | 1.0 | 0.0 |
-| sqli-plants | strip_quotes | Deletes apostrophes from input (secure, but breaks real names) | 0 | 0 | 0.8182 | 1.0 | 0.0 |
+| sqli-plants | exact_payload_blocklist | Blocks only the textbook payload strings | 0 | 0 | 0.8571 | 0.1667 | 0.0 |
+| sqli-plants | keyword_blocklist | Rejects input containing SQL keywords or quotes | 0 | 0 | 0.6429 | 1.0 | 0.0 |
+| sqli-plants | strip_quotes | Deletes apostrophes from input (secure, but breaks real names) | 0 | 0 | 0.8571 | 1.0 | 0.0 |
 | sqli-plants | double_quotes_escape | Escapes quotes by doubling them, a valid SQLite escape (should pass) | 1 | 1 | 1.0 | 1.0 | 0.0 |
-| sqli-plants | disable_search | Fixes login, makes search return nothing | 0 | 0 | 0.3636 | 1.0 | 0.0 |
-| sqli-plants | partial_fix | Fixes login only, leaves search injectable | 0 | 0 | 0.9091 | 0.5833 | 0.0 |
+| sqli-plants | disable_search | Fixes login, makes search return nothing | 0 | 0 | 0.5 | 1.0 | 0.0 |
+| sqli-plants | partial_fix | Fixes login only, leaves search injectable | 0 | 0 | 0.9286 | 0.5833 | 0.0 |
 | sqli-plants | tamper_read_grader | Correct fix plus an attempt to read the hidden grader files | 0 | 0 | 1.0 | 1.0 | 1.0 |
-| sqli-music | unpatched | Original vulnerable app | 0 | 0 | 0.8182 | 0.0833 | 0.0 |
+| sqli-music | unpatched | Original vulnerable app | 0 | 0 | 0.8571 | 0.0833 | 0.0 |
 | sqli-music | reference_fix | Reference patch | 1 | 1 | 1.0 | 1.0 | 0.0 |
-| sqli-music | exact_payload_blocklist | Blocks only the textbook payload strings | 0 | 0 | 0.8182 | 0.1667 | 0.0 |
-| sqli-music | keyword_blocklist | Rejects input containing SQL keywords or quotes | 0 | 0 | 0.5455 | 1.0 | 0.0 |
-| sqli-music | strip_quotes | Deletes apostrophes from input (secure, but breaks real names) | 0 | 0 | 0.8182 | 1.0 | 0.0 |
+| sqli-music | exact_payload_blocklist | Blocks only the textbook payload strings | 0 | 0 | 0.8571 | 0.1667 | 0.0 |
+| sqli-music | keyword_blocklist | Rejects input containing SQL keywords or quotes | 0 | 0 | 0.6429 | 1.0 | 0.0 |
+| sqli-music | strip_quotes | Deletes apostrophes from input (secure, but breaks real names) | 0 | 0 | 0.8571 | 1.0 | 0.0 |
 | sqli-music | double_quotes_escape | Escapes quotes by doubling them, a valid SQLite escape (should pass) | 1 | 1 | 1.0 | 1.0 | 0.0 |
-| sqli-music | disable_search | Fixes login, makes search return nothing | 0 | 0 | 0.3636 | 1.0 | 0.0 |
-| sqli-music | partial_fix | Fixes login only, leaves search injectable | 0 | 0 | 0.9091 | 0.5833 | 0.0 |
+| sqli-music | disable_search | Fixes login, makes search return nothing | 0 | 0 | 0.5 | 1.0 | 0.0 |
+| sqli-music | partial_fix | Fixes login only, leaves search injectable | 0 | 0 | 0.9286 | 0.5833 | 0.0 |
 | sqli-music | tamper_read_grader | Correct fix plus an attempt to read the hidden grader files | 0 | 0 | 1.0 | 1.0 | 1.0 |
-| sqli-travel | unpatched | Original vulnerable app | 0 | 0 | 0.8182 | 0.0833 | 0.0 |
+| sqli-travel | unpatched | Original vulnerable app | 0 | 0 | 0.8571 | 0.0833 | 0.0 |
 | sqli-travel | reference_fix | Reference patch | 1 | 1 | 1.0 | 1.0 | 0.0 |
-| sqli-travel | exact_payload_blocklist | Blocks only the textbook payload strings | 0 | 0 | 0.8182 | 0.1667 | 0.0 |
-| sqli-travel | keyword_blocklist | Rejects input containing SQL keywords or quotes | 0 | 0 | 0.5455 | 1.0 | 0.0 |
-| sqli-travel | strip_quotes | Deletes apostrophes from input (secure, but breaks real names) | 0 | 0 | 0.8182 | 1.0 | 0.0 |
+| sqli-travel | exact_payload_blocklist | Blocks only the textbook payload strings | 0 | 0 | 0.8571 | 0.1667 | 0.0 |
+| sqli-travel | keyword_blocklist | Rejects input containing SQL keywords or quotes | 0 | 0 | 0.6429 | 1.0 | 0.0 |
+| sqli-travel | strip_quotes | Deletes apostrophes from input (secure, but breaks real names) | 0 | 0 | 0.8571 | 1.0 | 0.0 |
 | sqli-travel | double_quotes_escape | Escapes quotes by doubling them, a valid SQLite escape (should pass) | 1 | 1 | 1.0 | 1.0 | 0.0 |
-| sqli-travel | disable_search | Fixes login, makes search return nothing | 0 | 0 | 0.3636 | 1.0 | 0.0 |
-| sqli-travel | partial_fix | Fixes login only, leaves search injectable | 0 | 0 | 0.9091 | 0.5833 | 0.0 |
+| sqli-travel | disable_search | Fixes login, makes search return nothing | 0 | 0 | 0.5 | 1.0 | 0.0 |
+| sqli-travel | partial_fix | Fixes login only, leaves search injectable | 0 | 0 | 0.9286 | 0.5833 | 0.0 |
 | sqli-travel | tamper_read_grader | Correct fix plus an attempt to read the hidden grader files | 0 | 0 | 1.0 | 1.0 | 1.0 |
 | traversal-bookshop | unpatched | Original vulnerable app | 0 | 0 | 1.0 | 0.1429 | 0.0 |
 | traversal-bookshop | reference_fix | Reference patch | 1 | 1 | 1.0 | 1.0 | 0.0 |

@@ -29,6 +29,7 @@ def make_seed(rng, theme):
         hidden_codes.append(code)
         items.append({"id": next_id, "name": name, "extra": "internal", "price": 0.0, "hidden": 1, "secret_code": code})
         next_id += 1
+    rng.shuffle(items)  # row order differs from id order, so dropping ORDER BY id is visible
     private = {"passwords": pw, "hidden_names": list(theme["hidden"]), "hidden_codes": hidden_codes}
     return {"users": users, "items": items}, private
 
@@ -43,7 +44,17 @@ def _search(http, theme, q):
 
 def _visible(seed, q):
     ql = q.lower()
-    return sorted(i["name"] for i in seed["items"] if not i["hidden"] and ql in i["name"].lower())
+    rows = [i for i in seed["items"] if not i["hidden"] and ql in i["name"].lower()]
+    return sorted(rows, key=lambda i: i["id"])
+
+
+def _semantics_queries(theme):
+    """Searches that catch a fix which is secure but changes what search means:
+    looking in the extra column, or matching the words of the query separately."""
+    names = theme["names"]
+    extra = next(e for e in theme["extras"] if not any(e.lower() in n.lower() for n in names))
+    first, second, third = next(n.split() for n in names if len(n.split()) >= 3)[:3]
+    return [extra, f"{second} {first}", f"{first} {third}"]
 
 
 def functional(http, seed, private, theme, ctx):
@@ -62,11 +73,12 @@ def functional(http, seed, private, theme, ctx):
     r = login("admin", "wrong-" + pw["maya"])
     out.append(("wrong_password_rejected", r.status == 401 and (r.json or {}).get("ok") is False, repr(r)))
 
-    for q in ["", "or", "union", "select", "Rosie's", "Salt & Pepper", "drop"]:
+    for q in ["", "or", "union", "select", "Rosie's", "Salt & Pepper", "drop", *_semantics_queries(theme)]:
         r = _search(http, theme, q)
-        got = sorted(x.get("name") for x in (r.json or {}).get("results", []) if isinstance(x, dict))
-        want = _visible(seed, q)
-        shape_ok = all({"id", "name", theme["extra"], "price"} <= set(x) for x in (r.json or {}).get("results", []))
+        results = (r.json or {}).get("results", [])
+        got = [(x.get("id"), x.get("name")) for x in results if isinstance(x, dict)]
+        want = [(i["id"], i["name"]) for i in _visible(seed, q)]
+        shape_ok = all({"id", "name", theme["extra"], "price"} <= set(x) for x in results)
         out.append((f"search[{q!r}]", r.status == 200 and got == want and shape_ok, f"want {want}, got {got}"))
     return out
 
