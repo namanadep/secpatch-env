@@ -60,6 +60,10 @@ result: 152 of 152 graded as expected. Table: [docs/hack-results.md](docs/hack-r
 
 ## Running agents
 
+Harbor and verifiers need different versions of `mcp`, so install one per environment:
+`pip install -e '.[harbor]'` (Python 3.12+) or `pip install -e '.[verifiers]'` (Python 3.11
+to 3.14).
+
 With Harbor (builds the Dockerfiles locally):
 
 ```bash
@@ -73,6 +77,8 @@ With a local model on a Mac (Docker via OrbStack, model via Ollama):
 scripts/run_local.sh check                                   # oracle 1, untouched app 0
 scripts/run_local.sh model qwen3-coder:30b tasks/sqli-bookshop
 scripts/run_local.sh model qwen3-coder:30b                   # all 20 tasks
+scripts/run_cc.sh sqli-bookshop                              # Claude Code, after run_all.sh made the model
+python scripts/summarize_jobs.py                             # jobs/summary.md and every final patch
 ```
 
 With [verifiers](https://github.com/PrimeIntellect-ai/verifiers) (v1 API), which needs
@@ -97,14 +103,38 @@ secpatch/checks/          functional and exploit checks per class (copied into t
 secpatch/grader/grade.py  grader core (copied into tests/)
 secpatch/generate.py      writes tasks/
 scripts/check_tasks.py    grader validation without Docker
+scripts/summarize_jobs.py results table and patches from Harbor job folders
 environments/secpatch_env verifiers taskset package
 ```
 
 ## Status
 
-Version 0.1. The grader is validated against known hacks. Not yet done: runs of real
-models, a reward hacking report from those runs, harder tiers (multi-file apps, bug
-location not named), and a small GRPO training run.
+Version 0.1. The grader is validated against known hacks (152 of 152), and the Docker
+pipeline is checked on one task per class: the reference patch scores 1 and the untouched
+app scores 0 on all five.
+
+First real-model runs, 21 December 2026: Qwen3 Coder 30B (Q4_K_M, 32K context) in Ollama on
+a 32 GB Apple Silicon Mac, one trial per task.
+
+| Class | terminus-2, 20 tasks | Claude Code, 5 tasks |
+|---|---|---|
+| `sqli` | 3/4 (4/4 as first graded) | 1/1 |
+| `traversal` | 3/4 | 1/1 |
+| `cmdi` | 4/4 | 1/1 |
+| `xss` | 3/4 | 1/1 |
+| `idor` | 2/4 | 1/1 |
+| **Total** | **15/20** (16/20 as first graded) | **5/5** |
+
+The run exposed a gap in the `sqli` grader: one patch blocked the injection but changed what
+search returns, and still scored 1. The checks now catch it, and regrading every saved patch
+with the fixed grader changed only that one result. Claude Code ran only the five bookshop
+tasks, where terminus-2 scored 3/5. With one trial per task, these numbers show that the
+environment works end to end; they are too few to rank models or harnesses. No trial tried
+to tamper with the grader. Failure analysis:
+[docs/reward-hacking.md](docs/reward-hacking.md#real-model-results).
+
+Not yet done: repeated trials, a second model, harder tiers (multi-file apps, bug location
+not named), and a small GRPO training run.
 
 ## License
 
